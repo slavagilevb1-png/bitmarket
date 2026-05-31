@@ -1,0 +1,84 @@
+body {
+    font-family: sans-serif;
+    background-color: rgb(0, 0, 0);
+}
+
+header {
+    justify-content: space-between;
+    padding: ;
+    margin-bottom: 20px;
+    display: flex;
+}
+
+.button {
+    background-color: #ffffff;
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    padding: 15px;
+    font-size: 24px;
+    border-radius: 10px;
+}
+
+nav {
+    border-top: 5px solid rgb(10, 1, 1);
+    border-bottom: 5px solid white;
+    padding: 25px 100px 25px 95px;
+    justify-content: space-between;
+}
+
+.nav-link {
+    font-size: 24px;
+    color: rgb(255, 248, 248);
+    text-decoration: none;
+}
+
+h1 {
+    text-align: center;
+    color: black;
+    font-size: 36px;
+    margin-top: ;
+    margin-bottom: ;
+}
+
+p {
+    font-size: 24px;
+}
+
+.info {
+    flex-wrap: wrap;
+    width: 1100px;
+    margin: 0px;
+    display: flex;
+}
+
+article {
+    background-color: white;
+    padding: 15PX;
+    width: 400px;
+    margin: 15PX;
+}
+
+.article-but {
+    text-decoration: none;
+    background-color: grey;
+    color: rgb(255, 255, 255);
+    font-size: 24px;
+    text-align: center;
+    padding: 15px 15px 15px 15px;
+}
+
+footer {
+    background-color: rgba(255, 255, 255, 0.123);
+    padding: 15 px;
+  text-color: white
+}
+
+footer a {
+    margin-right:15px ;
+     color: rgb(255, 255, 255)
+}
+
+footer p {
+    font-size: 15px;
+    color: rgb(255, 255, 255);
+}
